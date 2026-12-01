@@ -1,0 +1,1 @@
+HEALTH_CHECK = "SELECT 1;"

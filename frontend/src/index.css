@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-sea: #bfe3f5;
+  --color-shallow: #d8effa;
+  --color-wave: #f4fbff;
+  --color-snow: #ffffff;
+  --color-drift: #e6eef3;
+  --color-shore: #cddde7;
+  --color-ink: #35566a;
+  --color-road: #ddd3c2;
+  --color-pine: #5f9486;
+  --color-pine-dark: #457a6d;
+  --color-rock: #a9bfcc;
+  --color-wood: #94705a;
+  --color-wall: #f6e6cc;
+  --color-berry: #c9545a;
+  --color-gold: #f3bd4e;
+}

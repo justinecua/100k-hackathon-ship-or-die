@@ -1,0 +1,7 @@
+EMAIL_TAKEN = "Email already registered"
+INVALID_TOKEN = "Invalid token"
+LOGIN_FAILED = "Incorrect username, email or password"
+LOGIN_REQUIRED = "Enter your username or email and password"
+TOO_MANY_LOGINS = "Too many login attempts. Please wait 15 minutes and try again."
+TOO_MANY_REGISTRATIONS = "Too many attempts from this network. Please try again in an hour."
+USERNAME_TAKEN = "Username already taken"
